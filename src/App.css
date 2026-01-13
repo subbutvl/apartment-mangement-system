@@ -1,0 +1,53 @@
+/* Remove all width constraints and ensure full width usage */
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Ensure smooth transitions for theme changes */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Custom scrollbar for better UX */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--muted));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground));
+}
+
+/* Ensure all containers use full width */
+.w-full {
+  width: 100% !important;
+}
+
+/* Override any max-width constraints */
+.max-w-none {
+  max-width: none !important;
+}
+
+/* Better dark mode support */
+.dark {
+  color-scheme: dark;
+}
+
+.light {
+  color-scheme: light;
+}
